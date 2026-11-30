@@ -3094,9 +3094,114 @@
 					allDay: false
 				},
 				{
+					title: '렛미플라이',
+					description: '노인 남원 役 | 이형훈<br>선희 役 | 김지현<br>청년 남원 役 | 안지환<br>정분 役 | 홍지희',
+					start: '2026-12-24 15:00',
+					className: 'bg-blue',
+					allDay: false
+				},
+				{
+					title: '렛미플라이',
+					description: '노인 남원 役 | 오의식<br>선희 役 | 김지현<br>청년 남원 役 | 안지환<br>정분 役 | 홍지희',
+					start: '2026-12-24 19:30',
+					className: 'bg-blue',
+					allDay: false
+				},
+				{
+					title: '렛미플라이',
+					description: '노인 남원 役 | 안재욱<br>선희 役 | 배해선<br>청년 남원 役 | 안지환<br>정분 役 | 박슬기',
+					start: '2026-12-25 18:00',
+					className: 'bg-blue',
+					allDay: false
+				},
+				{
 					title: '<p class="event">프리뷰</p>리플리',
 					description: '박재이 役 | 안지환<br>강우영 役 | 황휘',
 					start: '2026-12-26 15:00',
+					className: 'bg-gray',
+					allDay: false
+				},
+				{
+					title: '렛미플라이',
+					description: '노인 남원 役 | 오의식<br>선희 役 | 윤공주<br>청년 남원 役 | 안지환<br>정분 役 | 박슬기',
+					start: '2026-12-27 18:00',
+					className: 'bg-blue',
+					allDay: false
+				},
+				{
+					title: '렛미플라이',
+					description: '노인 남원 役 | 이희준<br>선희 役 | 윤공주<br>청년 남원 役 | 안지환<br>정분 役 | 홍지희',
+					start: '2026-12-29 19:30',
+					className: 'bg-blue',
+					allDay: false
+				},
+				{
+					title: '렛미플라이',
+					description: '노인 남원 役 | 이희준<br>선희 役 | 김지현<br>청년 남원 役 | 안지환<br>정분 役 | 이수빈',
+					start: '2026-12-30 19:30',
+					className: 'bg-blue',
+					allDay: false
+				},
+				{
+					title: '리플리',
+					description: '박재이 役 | 안지환<br>강우영 役 | 한상훈',
+					start: '2026-12-31 20:00',
+					className: 'bg-gray',
+					allDay: false
+				},
+				{
+					title: '렛미플라이',
+					description: '노인 남원 役 | 안재욱<br>선희 役 | 배해선<br>청년 남원 役 | 안지환<br>정분 役 | 홍지희',
+					start: '2027-01-01 18:00',
+					className: 'bg-blue',
+					allDay: false
+				},
+				{
+					title: '렛미플라이',
+					description: '노인 남원 役 | 이희준<br>선희 役 | 배해선<br>청년 남원 役 | 안지환<br>정분 役 | 박슬기',
+					start: '2027-01-02 19:00',
+					className: 'bg-blue',
+					allDay: false
+				},
+				{
+					title: '리플리',
+					description: '박재이 役 | 안지환<br>강우영 役 | 김수호',
+					start: '2027-01-03 18:00',
+					className: 'bg-gray',
+					allDay: false
+				},
+				{
+					title: '리플리',
+					description: '박재이 役 | 안지환<br>강우영 役 | 황휘',
+					start: '2027-01-06 20:00',
+					className: 'bg-gray',
+					allDay: false
+				},
+				{
+					title: '리플리',
+					description: '박재이 役 | 안지환<br>강우영 役 | 황휘',
+					start: '2027-01-09 19:00',
+					className: 'bg-gray',
+					allDay: false
+				},
+				{
+					title: '리플리',
+					description: '박재이 役 | 안지환<br>강우영 役 | 한상훈',
+					start: '2027-01-10 20:00',
+					className: 'bg-gray',
+					allDay: false
+				},
+				{
+					title: '리플리',
+					description: '박재이 役 | 안지환<br>강우영 役 | 김수호',
+					start: '2027-01-15 20:00',
+					className: 'bg-gray',
+					allDay: false
+				},
+				{
+					title: '리플리',
+					description: '박재이 役 | 안지환<br>강우영 役 | 김수호',
+					start: '2027-01-17 18:00',
 					className: 'bg-gray',
 					allDay: false
 				}
