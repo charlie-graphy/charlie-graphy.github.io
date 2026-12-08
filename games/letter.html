@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<!-- 확대/축소는 막지 않습니다. 게임 조작 영역(#zone)의 touch-action으로 필요한 동작만 제어합니다. -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1a120c">
+
+	<meta name="description" content="배우 안지환 아카이브 사이트">
+    <meta name="keywords" content="안지환">
+    <meta property="og:image" content="https://blog.kakaocdn.net/dn/bpb0mG/btsMKDW3how/eF5FV41D8WPY4JtRAzrfrk/img.jpg">
+    <meta property="og:title" content="AHNJEEHWANY">
+    <meta property="og:description" content="배우 안지환 아카이브 사이트 - 답장을 기다릴게요">
+	<meta name="theme-color" content="#fff3dc">
+    <!-- 파비콘 -->
+    <link rel="apple-touch-icon" sizes="180x180" href="../img/favicon_io_new/apple-icon-180x180.png">
+    <link rel="icon" type="image/x-icon" href="../img/favicon_io_new/ms-icon-310x310.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../img/favicon_io_new/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../img/favicon_io_new/favicon-16x16.png">
+    
+<title>답장을 기다릴게요</title>
+<!-- 손글씨 느낌의 명조/바탕 서체 (SIL OFL 라이선스). 로딩에 실패하면 시스템 한글 서체로 자연스럽게 대체됩니다. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Nanum+Myeongjo&display=swap">
+<link rel="stylesheet" href="letter.css">
+</head>
+<body>
+
+<div id="game" data-state="READY">
+  <div id="desk"></div>
+
+  <!-- 배경 소품 (모두 인라인 SVG, 같은 삽화 톤으로 통일) -->
+  <div id="props" aria-hidden="true">
+    <div class="frame">
+      <!-- 촛불 -->
+      <svg class="prop candle" viewBox="0 0 100 100">
+        <circle cx="52" cy="54" r="44" fill="rgba(0,0,0,.35)"/>
+        <circle cx="50" cy="50" r="44" fill="url(#gBrass)"/>
+        <circle cx="50" cy="50" r="36" fill="#3a2410" opacity=".55"/>
+        <path d="M22 34 A34 34 0 0 1 44 17" fill="none" stroke="rgba(255,244,210,.55)" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="50" cy="50" r="27" fill="#e9dab2"/>
+        <circle cx="50" cy="50" r="27" fill="none" stroke="#b79d68" stroke-width="2"/>
+        <path d="M38 60 q2 6 0 9 M62 56 q-2 5 0 8" fill="none" stroke="#cdb98a" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="50" cy="50" r="30" fill="url(#gFlame)"/>
+        <g class="flame">
+          <ellipse cx="50" cy="45" rx="8" ry="13" fill="#ffb347"/>
+          <ellipse cx="50" cy="47" rx="4.5" ry="8" fill="#fff0b8"/>
+        </g>
+        <rect x="49" y="49" width="2" height="5" fill="#2b1a0e"/>
+      </svg>
+      <!-- 잉크병 + 깃펜 -->
+      <svg class="prop ink" viewBox="0 0 90 80">
+        <circle cx="30" cy="42" r="26" fill="rgba(0,0,0,.35)" transform="translate(3 4)"/>
+        <circle cx="30" cy="42" r="26" fill="url(#gGlass)"/>
+        <circle cx="30" cy="42" r="18" fill="none" stroke="url(#gBrass)" stroke-width="5"/>
+        <circle cx="30" cy="42" r="11" fill="#07050a"/>
+        <ellipse cx="26" cy="38" rx="4" ry="2" fill="rgba(255,255,255,.3)"/>
+        <path d="M44 70 C52 52 66 30 84 8 C80 28 70 50 50 72Z" fill="#e8dcc0" stroke="#a89572" stroke-width="1"/>
+        <path d="M46 71 L84 8" stroke="#8c7a55" stroke-width="1.2"/>
+        <path d="M60 46 l5 2 M64 38 l6 2 M69 30 l5 1.5" stroke="#a89572" stroke-width=".8" stroke-linecap="round"/>
+      </svg>
+      <!-- 행성 궤도 기록 종이 -->
+      <svg class="prop orbitpaper" viewBox="0 0 110 80">
+        <rect x="4" y="5" width="104" height="72" fill="rgba(0,0,0,.3)"/>
+        <path d="M2 3 L106 2 L108 74 L3 76Z" fill="#e6d3a2"/>
+        <path d="M2 3 L106 2 L108 74 L3 76Z" fill="url(#paperEdge)"/>
+        <g fill="none" stroke="#5a3a1e" stroke-width="1" opacity=".85">
+          <ellipse cx="55" cy="39" rx="42" ry="26" transform="rotate(-10 55 39)"/>
+          <ellipse cx="55" cy="39" rx="26" ry="15" transform="rotate(-10 55 39)" stroke-dasharray="2 2.5"/>
+          <path d="M14 66 H44 M14 70 H34" stroke-dasharray="3 1.5 6 1"/>
+          <path d="M92 10 v6 M89 13 h6 M20 14 v4 M18 16 h4 M98 58 v4 M96 60 h4" opacity=".8"/>
+        </g>
+        <circle cx="46" cy="40" r="3.5" fill="#5a3a1e"/>
+        <circle cx="94" cy="28" r="2.4" fill="#5a3a1e"/>
+        <circle cx="30" cy="22" r="1.2" fill="#5a3a1e"/><circle cx="76" cy="58" r="1.2" fill="#5a3a1e"/>
+      </svg>
+      <!-- 손으로 그린 달의 표면 -->
+      <svg class="prop moonpaper" viewBox="0 0 110 90">
+        <path d="M6 8 L108 5 L106 86 L4 84Z" fill="rgba(0,0,0,.3)"/>
+        <path d="M3 4 L104 2 L106 82 L2 85Z" fill="#e4d0a0"/>
+        <path d="M3 4 L104 2 L106 82 L2 85Z" fill="url(#paperEdge)"/>
+        <g transform="translate(44 44)" fill="none" stroke="#5a3a1e" stroke-linecap="round">
+          <circle r="27" fill="#efdfb4" stroke-width="1.1"/>
+          <path d="M0 -27 A27 27 0 0 0 0 27 A18 27 0 0 1 0 -27Z" fill="#5a3a1e" stroke="none" opacity=".2"/>
+          <ellipse cx="-9" cy="-8" rx="6" ry="5" stroke-width=".9"/>
+          <ellipse cx="9" cy="6" rx="8" ry="6.5" stroke-width=".9"/>
+          <ellipse cx="-4" cy="14" rx="3.5" ry="3" stroke-width=".8"/>
+          <ellipse cx="14" cy="-12" rx="3" ry="2.6" stroke-width=".8"/>
+          <path d="M-18 -16 l5 4 M-20 -10 l5 3 M2 -20 l4 3 M-14 4 l6 2 M-16 10 l5 1.5" stroke-width=".7" opacity=".7"/>
+        </g>
+        <g fill="none" stroke="#5a3a1e" stroke-width="1" stroke-linecap="round" opacity=".85">
+          <path d="M84 16 v6 M81 19 h6 M96 34 v4 M94 36 h4 M88 50 v5 M85.5 52.5 h5"/>
+          <path d="M76 66 h22 M76 72 h16 M76 78 h20" stroke-dasharray="3 1.5 5 1" opacity=".6"/>
+        </g>
+      </svg>
+      <!-- 황동 천문 관측 도구 -->
+      <svg class="prop astro" viewBox="0 0 90 90">
+        <circle cx="47" cy="48" r="40" fill="rgba(0,0,0,.35)"/>
+        <circle cx="45" cy="45" r="40" fill="none" stroke="url(#gBrass)" stroke-width="5"/>
+        <circle cx="45" cy="45" r="37.5" fill="none" stroke="#2b1a0a" stroke-width="1.6" stroke-dasharray=".7 2.1" opacity=".75"/>
+        <circle cx="45" cy="45" r="32" fill="#2c1b0d" opacity=".5"/>
+        <circle cx="45" cy="45" r="32" fill="none" stroke="#d9b25f" stroke-width="1.2" stroke-dasharray="1.2 3"/>
+        <circle cx="45" cy="45" r="25" fill="none" stroke="#c49a46" stroke-width=".8" stroke-dasharray=".8 1.9" opacity=".8"/>
+        <ellipse cx="45" cy="45" rx="32" ry="12" fill="none" stroke="url(#gBrass)" stroke-width="2.4" transform="rotate(-24 45 45)"/>
+        <ellipse cx="45" cy="45" rx="32" ry="12" fill="none" stroke="url(#gBrass)" stroke-width="2.4" transform="rotate(48 45 45)"/>
+        <path d="M45 8 V82 M8 45 H82" stroke="#c49a46" stroke-width="1.2"/>
+        <path d="M14 72 L76 18" stroke="url(#gBrass)" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="14" cy="72" r="3" fill="url(#gBrass)"/><circle cx="76" cy="18" r="2.4" fill="url(#gBrass)"/>
+        <circle cx="45" cy="45" r="5" fill="url(#gBrass)"/>
+        <path d="M14 32 A34 34 0 0 1 36 11" fill="none" stroke="rgba(255,248,220,.7)" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M70 76 A34 34 0 0 0 80 64" fill="none" stroke="rgba(255,248,220,.35)" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+      <!-- 천문학 책 -->
+      <svg class="prop book" viewBox="0 0 100 78">
+        <rect x="6" y="8" width="92" height="66" rx="3" fill="rgba(0,0,0,.35)"/>
+        <rect x="4" y="4" width="92" height="66" rx="3" fill="#5b2a1b"/>
+        <rect x="4" y="4" width="14" height="66" rx="3" fill="#3f1a10"/>
+        <rect x="9" y="9" width="82" height="56" rx="1.5" fill="none" stroke="#c9a45c" stroke-width="1.2"/>
+        <circle cx="56" cy="37" r="12" fill="none" stroke="#c9a45c" stroke-width="1.4"/>
+        <circle cx="56" cy="37" r="7" fill="none" stroke="#c9a45c" stroke-width=".8" stroke-dasharray="1.5 1.5"/>
+        <path d="M56 21 V53 M40 37 H72 M44.5 25.5 L67.5 48.5 M67.5 25.5 L44.5 48.5" stroke="#c9a45c" stroke-width="1"/>
+        <path d="M6 20 h10 M6 34 h10 M6 48 h10" stroke="#c9a45c" stroke-width="1.1" opacity=".7"/>
+        <rect x="92" y="7" width="5" height="60" fill="#e8dcc0"/>
+        <path d="M93 12 h3 M93 18 h3 M93 24 h3 M93 30 h3 M93 36 h3 M93 42 h3 M93 48 h3 M93 54 h3" stroke="#b9a37a" stroke-width=".6"/>
+        <rect x="8" y="68" width="86" height="4" fill="#e8dcc0"/>
+        <path d="M70 66 v10 l-3 -3 l-3 3 v-10Z" fill="#7a1a26"/>
+      </svg>
+    </div>
+  </div>
+
+  <div id="glow"></div>
+  <div id="warm"></div>
+  <div id="vignette"></div>
+  
+  	<a href="https://www.jeehwany.com/games" class="game-nav-btn" aria-label="게임 목록으로 돌아가기" title="게임 목록">
+	  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+	    <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+	    <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+	    <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+	    <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+	  </svg>
+	</a>
+      <h1 id="title">답장을 기다릴게요</h1>
+  <div id="timer" role="timer"></div>
+
+  <div id="pileL"></div>
+  <div id="pileR"></div>
+
+  <!-- 입력 영역: 모든 주요 조작은 여기서 Pointer Events로 처리 -->
+  <div id="zone">
+    <div id="work"></div>
+  </div>
+  <div id="probe"></div>
+  <div id="hint"></div>
+  <div id="fx"></div>
+
+  <div id="intro">
+    <div class="msg">
+      <p class="a">갈릴레오에게 보낼 편지가 잔뜩 쌓여 있습니다.</p>
+      <p class="b">편지 10통을 빠르게 보내세요!</p>
+    </div>
+    <button id="start" class="btn" type="button">시작하기</button>
+    <p class="note"></p>
+  </div>
+
+  <div id="outro" class="hidden">
+    <div class="msg">
+      <p class="a">갈릴레오에게 모든 편지를 보냈습니다.</p>
+      <p class="t" id="finalTime">0.00초</p>
+      <p class="q" id="quip"></p>
+    </div>
+    <button id="replay" class="btn" type="button">다시하기</button>
+  </div>
+
+  <button id="mute" type="button" aria-label="소리 켜기/끄기">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 9.5 H8 L13 5.5 V18.5 L8 14.5 H4Z" fill="currentColor" fill-opacity=".25"/>
+      <g class="waves"><path d="M16.2 9 C17.6 10.4 17.6 13.6 16.2 15"/><path d="M18.8 6.6 C21.4 9.4 21.4 14.6 18.8 17.4"/></g>
+      <path class="slash" d="M16 9.5 L21.5 15 M21.5 9.5 L16 15"/>
+    </svg>
+  </button>
+
+  <!-- 공용 그라디언트 정의 -->
+  <svg id="defs" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="paper0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e9c6"/><stop offset="1" stop-color="#e6d1a0"/></linearGradient>
+      <linearGradient id="paper1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2e3ba"/><stop offset="1" stop-color="#e2cb98"/></linearGradient>
+      <linearGradient id="paper2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7ecd0"/><stop offset="1" stop-color="#ead7ac"/></linearGradient>
+      <linearGradient id="paper3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#efdcae"/><stop offset="1" stop-color="#dfc48c"/></linearGradient>
+      <radialGradient id="paperEdge" cx=".5" cy=".5" r=".75"><stop offset=".62" stop-color="#7a4a1a" stop-opacity="0"/><stop offset="1" stop-color="#7a4a1a" stop-opacity=".3"/></radialGradient>
+      <linearGradient id="gEnv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6d0a0"/><stop offset="1" stop-color="#d3b983"/></linearGradient>
+      <radialGradient id="gWax" cx=".38" cy=".32" r=".85"><stop offset="0" stop-color="#cc3541"/><stop offset=".55" stop-color="#8d1626"/><stop offset="1" stop-color="#55091a"/></radialGradient>
+      <linearGradient id="gBrass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d98a"/><stop offset=".5" stop-color="#b88a2f"/><stop offset="1" stop-color="#7d5a1c"/></linearGradient>
+      <linearGradient id="gWood" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a4a2a"/><stop offset="1" stop-color="#3d2412"/></linearGradient>
+      <radialGradient id="gGlass" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#3b2f4a"/><stop offset="1" stop-color="#120d1a"/></radialGradient>
+      <radialGradient id="gFlame"><stop offset="0" stop-color="#ffc066" stop-opacity=".55"/><stop offset="1" stop-color="#ffc066" stop-opacity="0"/></radialGradient>
+    </defs>
+  </svg>
+</div>
+
+<script src="letter.js"></script>
+</body>
+</html>
