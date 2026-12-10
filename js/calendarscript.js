@@ -2977,7 +2977,7 @@
 				{
 					title: 'VL',
 					description: '<p class="event">굿바이 포토카드 증정</p>맥스 役 | 홍성원<br>스티비 役 | 안지환',
-					start: '2026-12-03 16:00',
+					start: '2026-12-03 20:00',
 					className: 'bg-yellow',
 					allDay: false
 				},
@@ -3087,8 +3087,8 @@
 					allDay: false
 				},
 				{
-					title: '<p class="event">첫 공연(프리뷰)</p>리플리',
-					description: '박재이 役 | 안지환<br>강우영 役 | 한상훈',
+					title: '리플리',
+					description: '<p class="event">첫 공연(프리뷰)</p>박재이 役 | 안지환<br>강우영 役 | 한상훈',
 					start: '2026-12-23 20:00',
 					className: 'bg-gray',
 					allDay: false
@@ -3115,8 +3115,8 @@
 					allDay: false
 				},
 				{
-					title: '<p class="event">프리뷰</p>리플리',
-					description: '박재이 役 | 안지환<br>강우영 役 | 황휘',
+					title: '리플리',
+					description: '<p class="event">프리뷰</p>박재이 役 | 안지환<br>강우영 役 | 황휘',
 					start: '2026-12-26 15:00',
 					className: 'bg-gray',
 					allDay: false
