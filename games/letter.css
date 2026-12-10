@@ -143,7 +143,7 @@ html, body {
   top: calc(18px + env(safe-area-inset-top, 0px));
   margin: 0;
   margin-left: 40px;
-  font: 400 clamp(17px, 4.6vw, 19px) / 1.15 var(--serif);
+  font: 400 clamp(17px, 4.6vw, 17px) / 1.15 var(--serif);
   letter-spacing: .12em;
   color: #dcc07e;
   text-shadow: 0 1px 2px rgba(0, 0, 0, .75);
@@ -561,10 +561,10 @@ html, body {
 	--nav-bg: rgba(255,255,255,.3);
 	--nav-border: rgba(107,53,16,.25);
 
-  width: 34px;
-  height: 34px;
-  min-width: 34px;
-  flex: 0 0 34px;
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+  flex: 0 0 32px;
 
   display: inline-flex;
   align-items: center;

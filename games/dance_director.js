@@ -40,8 +40,8 @@ const BALANCE = {
 
 const TYPES = {
   principal: { shout: '여러분!', name: '교장 선생님', danger: true, step: 'heavy', gap: .74, bub: '쿵', hint: '' },
-  female: { shout: '어머!', name: '여자 선생님', danger: true, step: 'heel', gap: .34, bub: '또각', hint: '' },
-  blue: { shout: '어?!', name: '남자 선생님', danger: true, step: 'brisk', gap: .42, bub: '뚜벅', hint: '' },
+  female: { shout: '어머!', name: '선생님', danger: true, step: 'heel', gap: .34, bub: '또각', hint: '' },
+  blue: { shout: '어?!', name: '선생님', danger: true, step: 'brisk', gap: .42, bub: '뚜벅', hint: '' },
   beige: { name: '선생님', danger: false, step: 'shuffle', gap: .62, bub: '♪', hint: '' },
 };
 const OPEN_T = BALANCE.openT, SIGHT_DELAY = BALANCE.sightDelay;

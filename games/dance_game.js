@@ -154,14 +154,14 @@
 
   /* ---------- loop ---------- */
   let cssW = 0, cssH = 0, dpr = 1;
-  function resize() { const r = stageEl.getBoundingClientRect(); dpr = Math.min(window.devicePixelRatio || 1, 2); cssW = r.width; cssH = r.height; cv.width = Math.max(1, Math.round(cssW * dpr)); cv.height = Math.max(1, Math.round(cssH * dpr)); }
+  function resize() { dpr = Math.min(window.devicePixelRatio || 1, 2); cssW = stageEl.clientWidth; cssH = stageEl.clientHeight;   // layout size: the stage may be turned 90 degrees on an upright phone, getBoundingClientRect would report the turned box
+    cv.width = Math.max(1, Math.round(cssW * dpr)); cv.height = Math.max(1, Math.round(cssH * dpr)); }
   new ResizeObserver(resize).observe(stageEl); window.addEventListener('resize', resize); resize();
 
-  /* ---------- pause: portrait phone (rotate screen) or hidden tab ---------- */
+  /* ---------- pause: hidden tab (an upright phone shows the game turned 90 degrees, see index.html) ---------- */
   const mqPortrait = window.matchMedia('(orientation: portrait) and (hover: none) and (pointer: coarse)');
   function updatePause() {
-    const block = mqPortrait.matches; $('rotate').classList.toggle('on', block);
-    const p = block || document.hidden;
+    const p = document.hidden;   // an upright phone no longer blocks the game: the screen is turned by CSS instead
     if (p === paused) return;
     paused = p; lastTs = 0;
     if (p) { pointers.clear(); spaceDown = false; refreshDancing(); SFX.stopMusic(); }   // nothing is restored on resume: the player presses again

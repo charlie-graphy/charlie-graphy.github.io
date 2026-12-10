@@ -1,9 +1,4 @@
-<!doctype html>
-<html>
-<head>
-<meta charset=utf8>
-<meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover">
-
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 	<meta name="description" content="배우 안지환 아카이브 사이트">
     <meta name="keywords" content="안지환">
     <meta property="og:image" content="https://blog.kakaocdn.net/dn/bpb0mG/btsMKDW3how/eF5FV41D8WPY4JtRAzrfrk/img.jpg">
@@ -15,84 +10,23 @@
     <link rel="icon" type="image/x-icon" href="../img/favicon_io_new/ms-icon-310x310.png">
     <link rel="icon" type="image/png" sizes="32x32" href="../img/favicon_io_new/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="../img/favicon_io_new/favicon-16x16.png">
-	<style>
-	:root {
-		color-scheme: light;
-		box-sizing: border-box;
-		padding-top: env(safe-area-inset-top, 0px);
-		padding-bottom: env(safe-area-inset-bottom, 0px)
-	}
-	html { scroll-padding-top: env(safe-area-inset-top, 0px) }
-	
-	body {
-		margin: 0;
-		padding: 0;
-		font: 14px -apple-system, BlinkMacSystemFont, sans-serif;
-		background: #fff;
-		color: #000
-	}
-	img { max-width: 100% }
-	[hidden]:not ([hidden=until-found i] ){ display: none !important }
-	</style>
-</head>
-<body>
-	<title>선생님 몰래 춤 연습</title>
-	<meta name="claude:viewport-fit-sides" content="cover">
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gowun+Dodum&display=swap">
-	<style>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gowun+Dodum&display=swap">
+<style>
 /* Layout: full-height column. HUD (gauge left, time right) on top, letterboxed classroom canvas in the middle. Single dark classroom look. */
-:root { --bg: #0d1514;
-	--ink: #e9efe4; 
-	--muted: #93a39c; 
-	--teal: #1f6b73; 
-	--orange: #ff7a2f; 
-	--red: #e0442b; 
-	--paper: #f4ecd6; 
-	--panel: #16211f; 
-	--display: "Black Han Sans", "Apple SD Gothic Neo", "Malgun Gothic",
-		sans-serif; 
-	--body: "Gowun Dodum", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
-	color-scheme: dark;
+:root{
+  --bg:#0d1514; --ink:#e9efe4; --muted:#93a39c; --teal:#1f6b73; --orange:#ff7a2f; --red:#e0442b; --paper:#f4ecd6; --panel:#16211f;
+  --display:"Black Han Sans","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --body:"Gowun Dodum","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  color-scheme:dark;
 }
-
-html, body {
-	height: 100%;
-	height: 100dvh;
-	overscroll-behavior: none
-}
-
-body {
-	background: var(--bg);
-	color: var(--ink);
-	font-family: var(--body);
-	font-size: 16px;
-	overflow: hidden;
-	padding-block: 0;
-	padding-left: max(16px, env(safe-area-inset-left, 0px));
-	padding-right: max(16px, env(safe-area-inset-right, 0px));
-	touch-action: none;
-	user-select: none;
-	-webkit-user-select: none;
-	-webkit-touch-callout: none;
-	-webkit-tap-highlight-color: transparent
-}
-
-#app {
-	box-sizing: border-box;
-	height: 100%;
-	display: flex;
-	flex-direction: column;
-	gap: 8px;
-	padding-block: 8px
-}
-
-#hud {
-	display: flex;
-	align-items: flex-start;
-	justify-content: space-between;
-	gap: 12px
-}
+html,body{height:100%;height:100dvh;overscroll-behavior:none}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;overflow:hidden;
+  padding-block:0;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+#app{box-sizing:border-box;height:100%;display:flex;flex-direction:column;gap:8px;padding-block:8px}
+#hud{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
 
 #brand {
 	display: flex;
@@ -144,364 +78,67 @@ body {
 	text-overflow: ellipsis;
 	letter-spacing: .01em
 }
-
-#stats {
-	flex: none;
-	display: flex;
-	flex-direction: column;
-	align-items: flex-end;
-	gap: 6px;
-	width: min(46vw, 230px)
+#stats{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:6px;width:min(46vw,230px)}
+#timer{flex:none;width:100%;font-family:var(--display);font-size:clamp(1.7rem,6vw,2.4rem);line-height:1;font-variant-numeric:tabular-nums;color:var(--paper);min-width:4.6em;text-align:right}
+#timer small{font-size:.5em;color:var(--orange)}
+#gauge{width:100%;min-width:0;display:flex;align-items:center;gap:8px}
+#gLabel{font-family:var(--display);font-size:1rem;color:var(--paper);flex:none}
+#gBar{flex:1;height:12px;border-radius:999px;background:#1c2a27;border:1px solid #2f4541;overflow:hidden}
+#gFill{display:block;height:100%;width:45%;background:#3fb56b;border-radius:999px;transition:background .15s}
+#gNum{font-family:var(--display);font-size:1rem;width:3.2em;text-align:right;font-variant-numeric:tabular-nums;color:var(--paper)}
+#gauge.mid #gFill{background:#ff9a2f}
+#gauge.crit #gFill{background:#e0442b;animation:gblink .7s ease-in-out infinite}
+#gauge.full #gFill{background:linear-gradient(90deg,#3fb56b,#a6f0b8,#3fb56b);background-size:200% 100%;animation:gshine 1.2s linear infinite}
+@keyframes gblink{50%{opacity:.55}}@keyframes gshine{to{background-position:-200% 0}}
+@media (prefers-reduced-motion:reduce){#gauge.crit #gFill,#gauge.full #gFill{animation:none}}
+#stage{position:relative;flex:1;min-height:0}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(8,14,13,.72);z-index:5}
+.overlay[hidden]{display:none}
+.card{max-width:26rem;width:100%;background:var(--panel);border:1px solid #2b3d39;border-radius:16px;padding:20px 22px;text-align:center;display:flex;flex-direction:column;gap:12px;max-height:100%;overflow:auto}
+.card h1{font-family:var(--display);font-weight:400;font-size:clamp(1.9rem,7vw,2.6rem);margin:0;color:var(--paper);text-wrap:balance}
+.card h1 em{font-style:normal;color:var(--orange)}
+.card p{margin:0;line-height:1.55;color:var(--ink);text-wrap:balance}
+.card .big{font-family:var(--display);font-size:2.8rem;color:var(--paper);font-variant-numeric:tabular-nums}
+.card .sub{color:var(--muted);font-size:.9rem}
+button{font-family:var(--display);font-size:1.25rem;background:var(--orange);color:#1a0f08;border:0;border-radius:12px;padding:12px 20px;cursor:pointer;touch-action:manipulation}
+button:focus-visible{outline:3px solid var(--paper);outline-offset:3px}
+#mute{position:fixed;right:calc(14px + env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:6;flex:none;width:44px;height:44px;padding:0;display:flex;align-items:center;justify-content:center;border-radius:50%;background:rgba(10,18,17,.62);color:var(--paper);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(3px)}
+#mute .mute{display:none}#mute[aria-pressed="true"] .waves{display:none}#mute[aria-pressed="true"] .mute{display:inline}
+#rotate{position:fixed;inset:0;z-index:50;display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center;background:rgba(8,14,13,.96);color:var(--paper)}
+#rotate.on{display:flex}
+#rotate svg{animation:rot 2.6s ease-in-out infinite;transform-origin:center}
+#rotate b{font-family:var(--display);font-weight:400;font-size:1.7rem}
+#rotate span{color:var(--muted);font-size:.95rem}
+@keyframes rot{0%,25%{transform:rotate(0)}65%,100%{transform:rotate(-90deg)}}
+@media (prefers-reduced-motion:reduce){#rotate svg{animation:none}}
+/* phone in landscape (or a phone held upright: the whole game is turned 90 degrees below): HUD floats over the top of the classroom, the canvas gets the whole screen */
+@media (orientation:landscape) and (max-height:520px), (orientation:portrait) and (hover:none) and (pointer:coarse){
+  body{padding-left:max(8px,env(safe-area-inset-left,0px));padding-right:max(8px,env(safe-area-inset-right,0px))}
+  #app{position:relative;padding-block:0;gap:0}
+  #hud{position:absolute;top:max(4px,env(safe-area-inset-top,0px));left:0;right:0;z-index:4;pointer-events:none;gap:8px}
+  #home{pointer-events:auto}
+  #title{font-size:.85rem}
+  #stats{width:min(26vw,128px);gap:2px;padding:3px 8px 4px;border-radius:10px;background:rgba(8,14,13,.5)}
+  #gBar{height:8px}#gLabel,#gNum{font-size:.75rem}#gNum{width:2.8em}
+  #hud #timer{font-size:1.4rem;min-width:0;text-shadow:0 1px 4px rgba(0,0,0,.8)}
+  #stage{position:absolute;inset:0}
+  .card{padding:12px 16px;gap:6px}.card h1{font-size:1.5rem}.card .big{font-size:2rem}.card p{font-size:.85rem;line-height:1.4}
+  button{padding:8px 16px;font-size:1.05rem}
 }
-
-#timer {
-	flex: none;
-	width: 100%;
-	font-family: var(--display);
-	font-size: clamp(1.7rem, 6vw, 2.4rem);
-	line-height: 1;
-	font-variant-numeric: tabular-nums;
-	color: var(--paper);
-	min-width: 4.6em;
-	text-align: right
-}
-
-#timer small {
-	font-size: .5em;
-	color: var(--orange)
-}
-
-#gauge {
-	width: 100%;
-	min-width: 0;
-	display: flex;
-	align-items: center;
-	gap: 8px
-}
-
-#gLabel {
-	font-family: var(--display);
-	font-size: 1rem;
-	color: var(--paper);
-	flex: none
-}
-
-#gBar {
-	flex: 1;
-	height: 12px;
-	border-radius: 999px;
-	background: #1c2a27;
-	border: 1px solid #2f4541;
-	overflow: hidden
-}
-
-#gFill {
-	display: block;
-	height: 100%;
-	width: 45%;
-	background: #3fb56b;
-	border-radius: 999px;
-	transition: background .15s
-}
-
-#gNum {
-	font-size: 1rem;
-	text-align: right;
-	font-variant-numeric: tabular-nums;
-	color: var(--paper)
-}
-
-#gauge.mid #gFill {
-	background: #ff9a2f
-}
-
-#gauge.crit #gFill {
-	background: #e0442b;
-	animation: gblink .7s ease-in-out infinite
-}
-
-#gauge.full #gFill {
-	background: linear-gradient(90deg, #3fb56b, #a6f0b8, #3fb56b);
-	background-size: 200% 100%;
-	animation: gshine 1.2s linear infinite
-}
-
-@
-keyframes gblink { 50%{
-	opacity: .55
-}
-
-}
-@
-keyframes gshine {
-	to {background-position: -200% 0
-}
-
-}
-@media ( prefers-reduced-motion :reduce) {
-	#gauge.crit #gFill, #gauge.full #gFill {
-		animation: none
-	}
-}
-
-#stage {
-	position: relative;
-	flex: 1;
-	min-height: 0
-}
-
-canvas {
-	position: absolute;
-	inset: 0;
-	width: 100%;
-	height: 100%;
-	display: block
-}
-
-.overlay {
-	position: absolute;
-	inset: 0;
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	padding: 16px;
-	background: rgba(8, 14, 13, .72);
-	z-index: 5
-}
-
-.overlay[hidden] {
-	display: none
-}
-
-.card {
-	max-width: 26rem;
-	width: 100%;
-	background: var(--panel);
-	border: 1px solid #2b3d39;
-	border-radius: 16px;
-	padding: 20px 22px;
-	text-align: center;
-	display: flex;
-	flex-direction: column;
-	gap: 12px;
-	max-height: 100%;
-	overflow: auto
-}
-
-.card h1 {
-	font-family: var(--display);
-	font-weight: 400;
-	font-size: clamp(1.9rem, 7vw, 2.6rem);
-	margin: 0;
-	color: var(--paper);
-	text-wrap: balance
-}
-
-.card h1 em {
-	font-style: normal;
-	color: var(--orange)
-}
-
-.card p {
-	margin: 0;
-	line-height: 1.55;
-	color: var(--ink);
-	text-wrap: balance
-}
-
-.card .big {
-	font-family: var(--display);
-	font-size: 2.8rem;
-	color: var(--paper);
-	font-variant-numeric: tabular-nums
-}
-
-.card .sub {
-	color: var(--muted);
-	font-size: .9rem
-}
-
-button {
-	font-family: var(--display);
-	font-size: 1.25rem;
-	background: var(--orange);
-	color: #1a0f08;
-	border: 0;
-	border-radius: 12px;
-	padding: 12px 20px;
-	cursor: pointer;
-	touch-action: manipulation
-}
-
-button:focus-visible {
-	outline: 3px solid var(--paper);
-	outline-offset: 3px
-}
-
-#mute {
-	position: fixed;
-	right: calc(14px + env(safe-area-inset-right, 0px));
-	bottom: calc(14px + env(safe-area-inset-bottom, 0px));
-	z-index: 6;
-	flex: none;
-	width: 44px;
-	height: 44px;
-	padding: 0;
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	border-radius: 50%;
-	background: rgba(10, 18, 17, .62);
-	color: var(--paper);
-	border: 1px solid rgba(255, 255, 255, .14);
-	backdrop-filter: blur(3px)
-}
-
-#mute .mute {
-	display: none
-}
-
-#mute[aria-pressed="true"] .waves {
-	display: none
-}
-
-#mute[aria-pressed="true"] .mute {
-	display: inline
-}
-
-#rotate {
-	position: fixed;
-	inset: 0;
-	z-index: 50;
-	display: none;
-	flex-direction: column;
-	align-items: center;
-	justify-content: center;
-	gap: 14px;
-	padding: 24px;
-	text-align: center;
-	background: rgba(8, 14, 13, .96);
-	color: var(--paper)
-}
-
-#rotate.on {
-	display: flex
-}
-
-#rotate svg {
-	animation: rot 2.6s ease-in-out infinite;
-	transform-origin: center
-}
-
-#rotate b {
-	font-family: var(--display);
-	font-weight: 400;
-	font-size: 1.7rem
-}
-
-#rotate span {
-	color: var(--muted);
-	font-size: .95rem
-}
-
-@
-keyframes rot { 0%,25%{
-	transform: rotate(0)
-}
-
-65%,100%{
-transform
-
-
-
-
-:rotate(-90deg)
-
-
-
-
-}
-}
-@media ( prefers-reduced-motion :reduce) {
-	#rotate svg {
-		animation: none
-	}
-}
-/* phone in landscape: HUD floats over the top of the classroom, the canvas gets the whole screen */
-@media ( orientation :landscape) and (max-height:520px) {
-	body {
-		padding-left: max(8px, env(safe-area-inset-left, 0px));
-		padding-right: max(8px, env(safe-area-inset-right, 0px))
-	}
-	#app {
-		position: relative;
-		padding-block: 0;
-		gap: 0
-	}
-	#hud {
-		position: absolute;
-		top: max(4px, env(safe-area-inset-top, 0px));
-		left: 0;
-		right: 0;
-		z-index: 4;
-		pointer-events: none;
-		gap: 8px
-	}
-	#home {
-		pointer-events: auto
-	}
-	#title {
-		font-size: .85rem
-	}
-	#stats {
-		width: min(26vw, 128px);
-		gap: 2px;
-		padding: 3px 8px 4px;
-		border-radius: 10px;
-		background: rgba(8, 14, 13, .5)
-	}
-	#gBar {
-		height: 8px
-	}
-	#gLabel, #gNum {
-		font-size: .75rem
-	}
-	#gNum {
-		width: 2.8em
-	}
-	#hud #timer {
-		font-size: 1.4rem;
-		min-width: 0;
-		text-shadow: 0 1px 4px rgba(0, 0, 0, .8)
-	}
-	#stage {
-		position: absolute;
-		inset: 0
-	}
-	.card {
-		padding: 12px 16px;
-		gap: 6px
-	}
-	.card h1 {
-		font-size: 1.5rem
-	}
-	.card .big {
-		font-size: 2rem
-	}
-	.card p {
-		font-size: .85rem;
-		line-height: 1.4
-	}
-	button {
-		padding: 8px 16px;
-		font-size: 1.05rem
-	}
+/* phone held upright: no "rotate your phone" step. The game is drawn as a landscape screen turned 90 degrees clockwise, filling the upright screen (tilt the phone's top to the left to read it upright). Sizes are layout sizes, so the canvas measures itself with clientWidth/Height */
+@media (orientation:portrait) and (hover:none) and (pointer:coarse){
+  body{padding:0}
+  #app{position:fixed;left:0;top:0;width:100vh;height:100vw;width:100dvh;height:100dvw;transform-origin:0 0;transform:translateX(100vw) rotate(90deg);transform:translateX(100dvw) rotate(90deg)}
+  #hud{top:max(4px,env(safe-area-inset-right,0px));left:max(8px,env(safe-area-inset-top,0px));right:max(8px,env(safe-area-inset-bottom,0px))}
+  #mute{right:calc(14px + env(safe-area-inset-bottom,0px));bottom:calc(14px + env(safe-area-inset-left,0px))}   /* #mute sits inside the turned #app, so it follows the turn (its fixed box is now the app box) */
+  #rotate{display:none !important}
 }
 </style>
-	<div id="app">
-		<div id="hud">
-			<div id="brand">
-				<a href="https://www.jeehwany.com/games" id="home" class="game-nav-btn" aria-label="게임 목록으로 돌아가기" title="게임 목록">
+<div id="app">
+  <div id="hud">
+    <div id="brand">
+      <a href="https://www.jeehwany.com/games" id="home" class="game-nav-btn" aria-label="게임 목록으로 돌아가기" title="게임 목록">
 					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 					    <rect x="3" y="3" width="7" height="7" rx="1.5"/>
 					    <rect x="14" y="3" width="7" height="7" rx="1.5"/>
@@ -509,74 +146,49 @@ transform
 					    <rect x="14" y="14" width="7" height="7" rx="1.5"/>
 					  </svg>
 				</a>
-				<span id="title">선생님 몰래 춤추기</span>
-			</div>
-			<div id="stats">
-				<span id="timer">00.00<small>초</small></span>
-				<div id="gauge" aria-label="흥 게이지">
-					<span id="gLabel">🎵</span>
-					<div id="gBar">
-						<i id="gFill"></i>
-					</div>
-					<b id="gNum">45%</b>
-				</div>
-			</div>
-		</div>
-		<div id="stage">
-			<canvas id="cv"></canvas>
-			<button id="mute" type="button" aria-label="소리 켜기/끄기"
-				aria-pressed="false">
-				<svg viewBox="0 0 24 24" width="22" height="22" fill="none"
-					stroke="currentColor" stroke-width="2" stroke-linecap="round"
-					stroke-linejoin="round" aria-hidden="true">
-        <path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"
-						stroke="none" />
-        <g class="waves">
-					<path d="M16 9a4 4 0 0 1 0 6" />
-					<path d="M18.5 6.5a8 8 0 0 1 0 11" /></g>
-        <g class="mute">
-					<path d="M16.5 9.5l5 5M21.5 9.5l-5 5" /></g>
+      <span id="title">선생님 몰래 춤 연습</span>
+    </div>
+    <div id="stats">
+      <span id="timer">00.00<small>초</small></span>
+      <div id="gauge" aria-label="흥 게이지"><span id="gLabel">🎵</span><div id="gBar"><i id="gFill"></i></div><b id="gNum">45%</b></div>
+    </div>
+  </div>
+  <div id="stage">
+    <canvas id="cv"></canvas>
+    <button id="mute" type="button" aria-label="소리 켜기/끄기" aria-pressed="false">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor" stroke="none"/>
+        <g class="waves"><path d="M16 9a4 4 0 0 1 0 6"/><path d="M18.5 6.5a8 8 0 0 1 0 11"/></g>
+        <g class="mute"><path d="M16.5 9.5l5 5M21.5 9.5l-5 5"/></g>
       </svg>
-			</button>
-			<div id="intro" class="overlay">
-				<div class="card">
-					<h1>
-						선생님 몰래 <em>춤 연습!</em>
-					</h1>
-					<p>화면을 꾹 누르는 동안 피아노 반주에 <br>맞춰 춤을 춰요. 손을 떼면 멈춰요.</p>
-					<p>
-						<b>춤추면 게이지가 차오르고, 멈추면 줄어듭니다.<br>0이 되거나 선생님에게 들키면 게임 오버!</b>
-					</p>
-					<p class="sub">춤춰도 괜찮은 선생님도 있어요.</p>
-					<button id="startBtn" type="button">시작하기</button>
-					<div class="sub">마우스 · 터치 · 스페이스바</div>
-				</div>
-			</div>
-			<div id="over" class="overlay" hidden>
-				<div class="card">
-					<h1 id="overTitle">들켰다!</h1>
-					<p id="overMsg"></p>
-					<div class="big" id="overTime">0.00초</div>
-					<button id="retryBtn" type="button">다시 도전</button>
-				</div>
-			</div>
-		</div>
-	</div>
-	<div id="rotate" aria-live="polite">
-		<svg viewBox="0 0 48 48" width="72" height="72" fill="none"
-			stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
-			stroke-linejoin="round" aria-hidden="true">
-			<rect x="14" y="5" width="20" height="38" rx="4" />
-			<path d="M22 38h4" /></svg>
-		<b>가로로 돌려주세요!</b><span>가로 화면에서 플레이 할 수 있어요.</span>
-	</div>
-	<script src="dance_scene.js"></script>
-	<script src="dance_figures.js"></script>
-	<script src="dance_staff.js"></script>
-	<script src="dance_audio.js"></script>
-	<script src="dance_choreo.js"></script>
-	<script src="dance_director.js"></script>
-	<script src="dance_game.js"></script>
+    </button>
+    <div id="intro" class="overlay">
+      <div class="card">
+        <h1>선생님 몰래 <em>춤 연습!</em></h1>
+        <p>화면을 꾹 누르는 동안 피아노 반주에 <br>맞춰 춤을 춰요. 손을 떼면 멈춰요.</p>
+		<p><b>춤추면 게이지가 차오르고, 멈추면 줄어듭니다.<br>0이 되거나 선생님에게 들키면 게임 오버!</b></p>
+		<p class="sub">춤춰도 괜찮은 선생님도 있어요.</p>
+        <button id="startBtn" type="button">시작하기</button>
+        <div class="sub">마우스 · 터치 · 스페이스바</div>
+      </div>
+    </div>
+    <div id="over" class="overlay" hidden>
+      <div class="card">
+        <h1 id="overTitle">들켰다!</h1>
+        <p id="overMsg"></p>
+        <div class="big" id="overTime">0.00초</div>
+        <button id="retryBtn" type="button">다시 도전</button>
+      </div>
+    </div>
+  </div>
+</div>
+<div id="rotate" aria-live="polite"><svg viewBox="0 0 48 48" width="72" height="72" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="14" y="5" width="20" height="38" rx="4"/><path d="M22 38h4"/></svg><b>휴대폰을 가로로 돌려주세요!</b><span>가로 화면에서 더 잘 보여요.</span></div>
+<script src="dance_scene.js"></script>
+<script src="dance_figures.js"></script>
+<script src="dance_staff.js"></script>
+<script src="dance_audio.js"></script>
+<script src="dance_choreo.js"></script>
+<script src="dance_director.js"></script>
+<script src="dance_game.js"></script>
 
-</body>
-</html>
+</body></html>
