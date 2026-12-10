@@ -66,12 +66,12 @@
                 </div>
 	            <div class="view-options">
 	                <div class="view-btn" data-view="single"><i class='bx bx-list-ul'></i></div>
-	                <div class="view-btn" data-view="grid"><i class='bx bx-grid'></i></div>
+	                <!-- <div class="view-btn" data-view="grid"><i class='bx bx-grid'></i></div> -->
 	            </div>
 	        </div>
 	
 	        <!-- 3번째 줄: 스크롤 가능한 콘텐츠 목록 -->
-	        <div class="game-list" id="list">
+	        <div class="game-list single" id="list">
 	            <!-- <div class="game-item" data-idx="1"><i class='bx bx-chevron-right'></i><a href="2048">지화니 2048</a></div> -->
 				<!-- <div class="game-item" data-idx="2"><i class='bx bx-chevron-right'></i><a href="clothes">아깨비 날개옷 입히기</a></div> -->
 				<!-- <div class="game-item" data-idx="3"><i class='bx bx-chevron-right'></i><a href="puzzle">지화니 조각 퍼즐</a></div> -->
@@ -84,11 +84,16 @@
 </html>
 <script>
 /* ===== 게임 목록 =====
-thumb : 사각형 사진 경로 (없거나 못 찾으면 글자 타일로 표시)
 run   : 같은 페이지 안에서 실행할 게임 함수 / href : 기존처럼 다른 페이지로 이동 */
 var GAMES = [
-	{ title:"지화니 2048", desc:"와앙 지화니 타일을 밀어 합쳐 2048 만들기", emoji:"😮",thumb:"img/games/2048.png", href:"2048"},
-	{ title:"2024 지환고사", desc:"안지환 배우님 2024년 필모 퀴즈", emoji:"📝", thumb:"img/games/2024exam.png", href:"2024exam" }
+	{ title:"지화니 2048", desc:"와앙 지화니 타일을 밀어 합쳐 2048 만들기", emoji:"😮", href:"games/2048"},
+	{ title:"2024 지환고사", desc:"안지환 배우님 2024년 필모 퀴즈", emoji:"📝", href:"games/2024exam"},
+	{ title:"달이 점점 커져", desc:"오늘 달도 지인짜 밝다!!!", emoji:"🌕", href:"games/moon", isNew:true},
+	{ title:"답장을 기다릴게요", desc:"10통의 편지를 빠르게 써서 보내기", emoji:"✉️", href:"games/letter", isNew:true},
+	{ title:"별들의 밤!", desc:"켄타우루스 이슬을 내려 소원을 가져 오늘은 축제의 밤", emoji:"🌠", href:"games/star", isNew:true},
+	{ title:"선생님 몰래 춤 연습", desc:"선생님 몰래 춤 연습 중인 학생듣", emoji:"🕺🏿", href:"games/dance", isNew:true},
+	{ title:"오렌지 껍질 까기", desc:"내가 어디서 봤는데, 오렌지로 연습할 수 있대", emoji:"🍊", href:"games/orange", isNew:true},
+	{ title:"오렌지 쌓기", desc:"여기 오렌지가 어딨는데?", emoji:"🍊", href:"games/stack", isNew:true}
 ];
 
 var cs = document.getElementById("cs"), 
@@ -115,7 +120,7 @@ GAMES.forEach(function(g, i){
 	
 	var t = document.createElement("div"); t.className = "thumb"; t.textContent = g.emoji;
   
-	if (g.thumb) { var im = new Image(); im.alt = ""; im.onload = function(){ t.textContent = ""; t.appendChild(im); }; im.src = g.thumb; }
+	if (g.isNew) a.classList.add("is-new");
 
 	var x = document.createElement("div"); x.className = "txt";
   
@@ -138,6 +143,6 @@ $(document).ready(function() {
         	$(this).attr("href",$(this).attr("href")+"?only=content-section");
         });
 	}
-    $(".view-btn").click(function(){ $(".game-list").toggleClass("single", $(this).data("view") === "single"); });
+   // $(".view-btn").click(function(){ $(".game-list").toggleClass("single", $(this).data("view") === "single"); });
 });
 </script>
