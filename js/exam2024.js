@@ -6,7 +6,7 @@ let group = 0,
 	url = "",
 	imgQ = [];
 const urlParams = new URL(location.href).searchParams;
-loadScript("js/exam2024_msg.js");
+loadScript("../js/exam2024_msg.js");
 
 $(window).on('resize orientationchange', function() {
 	if(!$('.ready').is(':hidden') || !$('.ing').is(':hidden')){
@@ -27,7 +27,7 @@ $(document).ready(function(){
 	name = urlParams.get('name');
 	score = urlParams.get('score');
     let isDragging = false,
-    	imgQList = ['img/q1.jpeg','img/q2.jpeg','img/q3.jpeg','img/q4.jpeg','img/q5.jpeg'];
+    	imgQList = ['../img/q1.jpeg','../img/q2.jpeg','../img/q3.jpeg','../img/q4.jpeg','../img/q5.jpeg'];
     
     for(let i = 0; i < imgQList.length; i++) {
         imgQ[i] = $('<img>',{'class':'slide-in','src':imgQList[i],'style':'height:230px;margin-bottom:20;border:1px solid #aaa;'})
@@ -47,7 +47,7 @@ $(document).ready(function(){
 					$('.titleText .group').attr('data-id',group);
 					$('.titleText .group').text(groupCont[group]);
 				    $('.score').text(score+"점");
-				    url = "https://www.jeehwany.com/2024exam?group="+group+"&name="+name+"&score="+score;
+				    url = "https://www.jeehwany.com/games/2024exam?group="+group+"&name="+name+"&score="+score;
 		    		$("html, body").css({'overflow-x':'hidden','overflow-y':'auto'});
 		    		showContent(group, score);
 		        	$("article.result").fadeIn();
